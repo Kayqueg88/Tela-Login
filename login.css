@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Fundo geral */
+body {
+    background-color: #e6f0fa; /* Azul bem claro */
+    color: #333;
+}
+
+/* Cabeçalho */
+.logo {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #0066cc;
+    padding: 20px;
+}
+
+/* Banner principal */
+.banner {
+    background: linear-gradient(90deg, #b3d9ff, #80c1ff);
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+.banner h2 {
+    color: #004080;
+}
+
+.banner p {
+    font-size: 1.2rem;
+}
+
+/* Container do chat */
+.chat-container {
+    background-color: #ffffff;
+    max-width: 400px;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* Cabeçalho do chat */
+.chat-header {
+    background-color: #3399ff;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Área de mensagens */
+.chat-messages {
+    padding: 15px;
+    min-height: 200px;
+    background-color: #f7fbff;
+}
+
+.Caixa {
+    background-color: #cce6ff;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+/* Formulário de login */
+.container.log {
+    padding: 15px;
+    background-color: #f0f8ff;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #b3d9ff;
+    border-radius: 5px;
+}
+
+.btn-enviar{
+    width: 100%;
+    padding: 10px;
+    background-color: #3399ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+} 
+
+.btn-criar{
+
+background: none;
+  border: none;
+  box-shadow: none;
+text-decoration: underline;
+  cursor: pointer;
+  font-size: 0.9rem;
+  margin-top: 10px;
+  display: inline-block;
+  color:#369bff
+}
+
+button:hover {
+    background-color: #267acc;
+}
+
